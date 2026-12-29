@@ -1,53 +1,106 @@
-// const falcon = {
-//     fullName:"AbdulHaseeb",
-//     cgpa:78,
-//     hobbies:"Learning",
-//     age:21
-// }
+// 29 12 2026
 
+// 1. Store your name, age and city in variables, then print them in one sentence.
+// Solution:
 
-// falcon["age"] = falcon["age"] + 1
-// console.log(falcon.age);
-// console.log(falcon.hobbies);
-// console.log(falcon["fullName"]);
+// let fullName = "FalconH";
+// let age = 21;
+// let city = "Karachi";
 
+// console.log(`My name is ${fullName}, I live in ${city} city and I am ${age} year old`);
 
+// 2. Take the length and width of a rectangle and print its area and perimeter.
+// Solution:
 
-// 1. Modulus: Find the remainder when 47 is divided by 6.
+// let length = Number(prompt("Enter length of rectangle: "))
+// let width = Number(prompt("Enter width of rectangle: "))
 
-// solution
+// let area = length * width;
+// let perimeter = 2 * (length + width);
 
-let a = 47;
-let b = 6;
+// console.log(`area: ${area}\nperimeter: ${perimeter}`);
 
-console.log(a%b);
+// 3. Convert a temperature from Celsius to Fahrenheit.
+// Solution:
 
+// let tempInCel = Number(prompt("Enter temperature: "));
+// let conversionInFahrenhiet = (tempInCel * 9/5) + 32;
+// console.log(conversionInFahrenhiet);
 
-// 2. Exponentiation: Calculate 4 raised to the power of 3.
+// 4. Take marks of three subjects and print the total and average.
+// Solution:
 
-console.log(4**3);
+// let mark1 = Number(prompt("Enter mark1: "));
+// let mark2 = Number(prompt("Enter mark2: "));
+// let mark3 = Number(prompt("Enter mark3: "));
 
+// let total = mark1 + mark2 + mark3;
+// let average = total/3;
 
-// 3. Addition: Add 275 and 389.
+// console.log(`total: ${total}\nAverage: ${average}`);
 
-console.log(275+389);
+// 5. Convert 500 minutes into hours and remaining minutes.
+// Solution:
 
+// let minute = 500;
+// let convertToHour = Math.floor(minute / 60);
+// let remainingMin = minute % 60;
 
-// 4. Subtraction: Subtract 148 from 500.
+// console.log(`${convertToHour}h ${remainingMin}m`);
 
-console.log(148-500);
+// 6. Take a price and a discount percentage, then print the final price.
+// Solution:
 
-// 5. Division: Divide 945 by 15.
+// let price = Number(prompt("Enter price: "));
+// let discountPer = 5;
 
-console.log(945/15);
+// let Discount = (price * discountPer) / 100;
+// console.log(`${price - Discount}`);
 
+// 7. Get the last digit of the number 4827, then get the number without its last digit.
+// Solution:
 
-// 6. Multiplication: Multiply 36 by 24.
+// let Number = 4827
+// let lastDigit = Number % 10;
+// let getNumberWithOutLastDigit = Number / 10;
 
-console.log(36*24)
+// console.log(`Number: ${Number}\nlast Digit: ${lastDigit}\nNumber without last Digit${Math.floor(getNumberWithOutLastDigit)}`);
 
-// 7. Increment & Decrement: A variable starts at 50. Increment it 5 times and then decrement it 3 times. What is its final value?
+// 8. Start a variable score at 50. Update it using +=, -=, *= and /=, printing it after each step.
+// Solution:
 
+// let variable = 50;
+// console.log(variable += 5);
+// console.log(variable -= 5);
+// console.log(variable *= 5);
+// console.log(variable /= 5);
 
+// 9. Find the sum of the digits of a three-digit number such as 472.
+// Solution:
 
-// Send me your answers, bro! 🦅
+// let Number = 472;
+
+// let digit1 = Number % 10; // 2
+// let rest = Math.floor(Number / 10); // 47
+
+// let digit2 = rest % 10; // 7
+// let digit3 = Math.floor(rest / 10);
+
+// let sum = digit1 + digit2 + digit3;
+// console.log(sum);
+
+// 10. Swap the values of two variables using a third variable.
+// Solution:""
+
+// let a;
+// let b;
+// let c;
+
+// a = 5;
+// b = 10;
+// c = a;
+// a = b;
+// b = c;
+
+// console.log(a)
+// console.log(b);
