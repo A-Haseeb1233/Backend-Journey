@@ -104,3 +104,111 @@
 
 // console.log(a)
 // console.log(b);
+
+// ********* 30 12 2026 ************* //
+
+// 1. Calculate the area and circumference of a circle from its radius.
+// Solution:
+
+// let radius = Number(prompt("Enter radius: "));
+// let circuntances = 2 * Math.PI * radius;
+// //string return
+// console.log(circuntances.toFixed(2));
+// // return numbers
+// console.log(Math.round((circuntances * 100) / 100));
+
+// 2. Calculate simple interest from principal, rate and time.
+// Solution:
+
+// let principal = 1000000;
+// let rate = 10;
+// let time = 10;
+
+// let interest = (principal * rate * time) / 100
+
+// let finalValue = principal + interest
+
+// console.log(finalValue);
+
+
+
+// 3. Convert 10000 seconds into hours, minutes and seconds.
+// Solution:
+
+// let second = 10000;
+// let secondToHour = Math.floor(second / 60 / 60);
+// let secondToMin = Math.floor((second % 3600) / 60);
+// let secondToSecond = second % 60
+
+// console.log(`${secondToHour}h ${secondToMin}m ${secondToSecond}s`)
+
+
+
+// 4. Reverse a three-digit number such as 583 using only arithmetic operators.
+// Solution:
+
+// let num = 583;
+// let d1 = num % 10 // 3
+// let rest = Math.floor(num/10); // 58
+
+// let d2 = rest % 10;
+// let d3 = Math.floor(rest / 10);
+
+// let reversed = d1*100 + d2*10 + d3*1
+
+
+// 5. Split a bill among friends after adding a 10% tip, and show each person's share to 2 decimal places.
+// Solution:
+
+// let bill = Number(prompt("Enter a bill amount"));
+// let tipPer = 10;
+
+// let tipAmount = bill * tipPer / 100;
+
+// let finalBill = bill + tipAmount;
+
+// let share = finalBill / 3;
+
+// console.log(Math.round(share));
+
+
+
+// 6. Take age and ticket status, then print true or false for whether entry is allowed (18 or older and has a ticket).
+// Solution:
+
+// let age = 18;
+// let hasTicket = true;
+
+// console.log(age >= 18 && hasTicket === true);
+
+
+
+// 7. Print true if a number is divisible by both 3 and 5.
+// Solution:
+
+// let num = Number(prompt("Enter number: "));
+
+// console.log(num%3===0 && num%5===0);
+
+// 8. Print true if a number lies between 10 and 50, including both.
+// Solution:
+
+// let num = Number(prompt("Enter number: "));
+// console.log(num >= 10 && num <= 50);
+
+
+// 9. Join a first name and last name, then use += to add a title and a city to the same string.
+// Solution:
+
+// let firstName = "Falcon";
+// let lastName = "H";
+// let finalString = firstName + lastName;
+
+// finalString += " Backend Engineer" + " Karachi"
+
+// 10. Guess the output of typeof on 10, "10", true, undefined and null, then run it and note anything surprising.
+// Solution:
+
+let num = 10 // number
+
+let num1 = "10" // string
