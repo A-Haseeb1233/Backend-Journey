@@ -209,6 +209,172 @@
 // 10. Guess the output of typeof on 10, "10", true, undefined and null, then run it and note anything surprising.
 // Solution:
 
-let num = 10 // number
+// let num = 10 // number
 
-let num1 = "10" // string
+// let num1 = "10" // string
+
+
+
+// 1. Check whether a number is positive, negative or zero.
+// Solution:
+
+// let num = Number(prompt("Enter number: "));
+// let result;
+
+// if(num === 0) {
+//     result = "Zero";
+// } else if(num > 0){
+//     result = "Positive";
+// } else if (num < 0){
+//     result = "Negative";
+// } else {
+//     result = "Kindly Insert Only Numbers :)";
+// }
+
+// console.log(result);
+
+// 2. Check whether a number is even or odd.
+// Solution:
+
+// let num = Number(prompt("Enter number: "));
+
+// if(num % 2 === 0) {
+//     console.log("Even");
+// } else {
+//     console.log("odd");
+// }
+
+
+// // ternary 
+
+// console.log(num % 2 === 0? "Even" : "Odd");
+
+
+
+
+// 3. Take a person's age and print whether they can vote (18 or older).
+// Solution:
+
+// let age = Number(prompt("Enter your age: "));
+// let isVote;
+// if(age >= 18) {
+//     isVote = true;
+// } else {
+//     isVote = false;
+// }
+
+// also we can using ternary;
+
+
+
+// 4. Take two numbers and print the larger one, or say that they are equal.
+// Solution:
+
+// let num1 = Number(prompt("Enter number1"));
+// let num2 = Number(prompt("Enter number2"));
+
+// if(num1 === num2) {
+//     console.log("Num1 is equal to num2");
+// } else if(num1 > num2) {
+//     console.log("Num1 is Larger than num2");
+// } else {
+//         console.log("Num1 is smaller than num2");
+// }
+
+// 5. Take marks out of 100 and print the grade: A (80+), B (70+), C (60+), D (50+), otherwise Fail.
+// Solution:
+
+// let marks = Number(prompt("Enter your marks: "));
+// let grade;
+// if (marks >= 80) {
+//     grade = "A";
+// } else if (marks >= 70) {
+//     grade = "B"
+// } else if (marks >= 60) {
+//     grade = "C"
+// } else if (marks >= 50) {
+//     grade = "D"
+// } else {
+//     grade = "Fail";
+// }
+
+// 6. Check a username and password, and print a different message for a wrong username and a wrong password.
+// Solution:
+
+// let username = "falconh";
+// let usernames = prompt("Enter usernames");
+
+// if(username === usernames){
+//     console.log("Correct Username");
+    
+//     let password = 12345;
+//     let userPassword = Number(prompt("Enter password"));
+//     if(password === userPassword){
+//         console.log("Password correct");
+//         console.log("Dashboard");
+//     } else {
+//         console.log("Invalid password")
+//     }
+// } else {
+//     console.log("Invalid username")
+// }
+
+// 7. Check whether a year is a leap year. Test it with 1900, 2000, 2024 and 2026.
+// Solution:
+
+// let year = Number(prompt("Enter year: "));
+// let isLeapYear;
+// if(year % 400 === 0 && year % 100 !== 0) {
+//     isLeapYear = true;
+// } else if (year % 4 === 0 && year % 100 !== 0) {
+//     isLeapYear = true;
+// } else {
+//     isLeapYear = false;
+// }
+
+// console.log(isLeapYear);
+
+// 8. Find the largest of three numbers without using Math.max.
+// Solution:
+
+let num1 = Number(prompt("Enter num1: "));
+let num2 = Number(prompt("Enter num2: "));
+let num3 = Number(prompt("Enter num3: "));
+
+let check = -Infinity;
+
+if(num1 > check) {
+    check = num1;
+} else if (num2 > num1) {
+    check = num2;
+} else {
+    check = num3;
+} 
+
+console.log(check);
+
+
+// 9. Take three sides and check whether they can form a triangle. If they can, say whether it is equilateral, isosceles or scalene.
+// Solution:
+
+// let s1 = Number(prompt("Enter first side: "));
+// let s2 = Number(prompt("Enter second side: "));
+// let s3 = Number(prompt("Enter third side: "));
+
+// let triangle;
+
+// if(s1 === s2 && s2 === s3){
+//     triangle = "Equilateral";
+// } else if (s1 === s2 || s2 === s3 || s1 ===s3){
+//     triangle = "isosceles";
+// } else {
+//     triangle = "scalene";
+// }
+
+// console.log(triangle);
+
+
+
+
+// 10. Calculate an electricity bill: the first 100 units cost 10 rupees each, the next 100 cost 15 each, and any units above 200 cost 20 each.
+// Solution:
