@@ -37,6 +37,12 @@ This is my personal learning log as I go from JavaScript basics all the way to b
 
 Land a backend developer role and eventually transition into DevSecOps 
 
+
+## 2027 Goals
+- [ ] Master JavaScript
+- [ ] Attend SMIT classes regularly
+- [ ] Crack a software house internship or a junior developer job
+
 ## 🔗 Connect
 
 Built by **FalconH** — [GitHub](https://github.com/A-Haseeb1233)

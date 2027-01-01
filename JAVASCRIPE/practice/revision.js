@@ -337,21 +337,21 @@
 // 8. Find the largest of three numbers without using Math.max.
 // Solution:
 
-let num1 = Number(prompt("Enter num1: "));
-let num2 = Number(prompt("Enter num2: "));
-let num3 = Number(prompt("Enter num3: "));
+// let num1 = Number(prompt("Enter num1: "));
+// let num2 = Number(prompt("Enter num2: "));
+// let num3 = Number(prompt("Enter num3: "));
 
-let check = -Infinity;
+// let check = -Infinity;
 
-if(num1 > check) {
-    check = num1;
-} else if (num2 > num1) {
-    check = num2;
-} else {
-    check = num3;
-} 
+// if(num1 > check) {
+//     check = num1;
+// } else if (num2 > num1) {
+//     check = num2;
+// } else {
+//     check = num3;
+// } 
 
-console.log(check);
+// console.log(check);
 
 
 // 9. Take three sides and check whether they can form a triangle. If they can, say whether it is equilateral, isosceles or scalene.
@@ -378,3 +378,132 @@ console.log(check);
 
 // 10. Calculate an electricity bill: the first 100 units cost 10 rupees each, the next 100 cost 15 each, and any units above 200 cost 20 each.
 // Solution:
+
+// let n = Number(prompt("Enter your numberL: "));
+// let sum = 0;
+
+// for(let i = 0; i <= n; i++){
+//     sum += i;
+// }
+
+// console.log(sum);
+
+// let n = Number(prompt("Enter a number: "));
+// let i = 0;
+// while(i <= 10) {
+//     console.log(`${n} * ${i} = ${n*i}`);
+//     i++;
+// };
+
+// let str = "JavaScript";
+// let count = 0;
+// for(let val of str){
+//     console.log(val);
+//     count++;
+// }
+
+// console.log(count);
+
+
+let name = "Abdul Haseeb";
+
+// String ka har character alag line par print karo. "code" → c o d e
+// Bina .length ke characters count karo. "karachi" → 7
+// Count karo ke "a" kitni baar aaya hai. "banana" → 3
+
+
+// let str = "code";
+// for(let val of str){
+//     console.log(str);
+// }
+
+// let str1 = "karachi";
+// let count = 0;
+// for(let val of str1){
+//     console.log(str1);
+//     count++;
+// }
+
+// console.log(count);
+
+// let str2 = "banana";
+// let count = 0;
+// for(let val of str2){
+//     if(val === "a"){
+//         count++;
+//     }
+// }
+
+// console.log(count);
+
+
+// Medium
+
+// Vowels count karo. "javascript" → 3
+// Spaces hata kar nayi string banao. "i love js" → "ilovejs"
+// String ko reverse karo, .reverse() ke baghair. "node" → "edon"
+// Uppercase letters count karo. "HeLLo" → 3
+
+// let str = "javascript";
+// str.toLowerCase();
+// let count = 0;
+// for(let val of str){
+//     if(val === "a" || val === "e" || val === "i" || val === "o" || val === "u"){
+//         count++;
+//     }
+// }
+
+// console.log(count);
+
+
+// let str = "i love js";
+// let newStr = ""
+// for(let val of str){
+//     if(val === " "){
+//         continue;
+//     }
+// newStr += val;
+
+// }
+
+// console.log(newStr);
+
+
+// let str = "FalconH";
+
+// for(let i = 1;)
+
+
+// let str = "banana bread";
+// str.toLowerCase();
+// let count = 0;
+// for(let val of str){
+//     if(val === "b"){
+//         count++;
+//     }
+// }
+
+// console.log(count);
+
+
+// let str = "banana bread";
+// str.toLowerCase();
+// let count = 0;
+
+// for(let i = 0; i <= str.length; i++){
+//     if(str[i] === "b"){
+//         count++;
+//     }
+// }
+
+// console.log(count);
+
+
+const sisters = ["Sister 1", "Sister 2"]; // add their names
+
+for (const sister of sisters) {
+  console.log(`Happy New Year 2027, ${sister}! 🎉`);
+  console.log("May this year bring you lots of happiness 💖\n");
+}
+
+console.log("P.S. I love you both equally... don't fight 😄");
